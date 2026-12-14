@@ -1,0 +1,19 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "kursi": {
+      "live": {
+        ".read": "auth != null && auth.uid === 'UID_OPERATOR'",
+        ".write": "auth != null && auth.uid === 'UID_OPERATOR'"
+      },
+      "arsip": {
+        ".read": "auth != null && auth.uid === 'UID_OPERATOR'",
+        "$id": {
+          ".write": "auth != null && auth.uid === 'UID_OPERATOR' && newData.exists()",
+          ".validate": "newData.hasChildren(['id','rows','time','source']) && newData.child('id').val() === $id && newData.child('source').val() === 'esp'"
+        }
+      }
+    }
+  }
+}

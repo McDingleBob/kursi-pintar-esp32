@@ -8,3 +8,9 @@ secrets.h
 __pycache__/
 .env
 build/
+.firebase/
+**/config.js
+*.log
+stop-relay.flag
+Akses-ErgoSense.txt
+KursiML.js
