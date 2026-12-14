@@ -1,0 +1,10 @@
+secrets.h
+*.csv
+*.zip
+*.json
+*.docx
+*.pdf
+.ipynb_checkpoints/
+__pycache__/
+.env
+build/
